@@ -8,9 +8,6 @@ Golden Dataset Generator using Ragas TestsetGenerator.
     python goldengen.py
 
 Результат: golden_dataset.json
-
-ВАЖЛИВО: Після генерації зробіть manual review —
-виправте або видаліть неякісні приклади, уточніть категорії.
 """
 
 import json
